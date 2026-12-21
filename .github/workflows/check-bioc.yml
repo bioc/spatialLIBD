@@ -67,7 +67,7 @@ env:
   # Allow checks to run when optional suggested packages are unavailable.
   _R_CHECK_FORCE_SUGGESTS_: 'false'
   has_testthat: 'true'
-  run_covr: 'false'
+  run_covr: 'true'
   run_pkgdown: 'true'
   has_RUnit: 'false'
   cache-version: 'cache-v1'
