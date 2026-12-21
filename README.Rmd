@@ -215,7 +215,7 @@ This package was developed using `r BiocStyle::Biocpkg('biocthis')`.
 
 ## Where our visitors come from
 
-The number of visitors to the `spatialLIBD` apps and websites (this website, the [spatialLIBD app](http://spatial.libd.org/spatialLIBD/), and the apps for other LIBD projects built with `spatialLIBD`) by country, from Google Analytics. You can also open the [full report](https://datastudio.google.com/reporting/538cea7a-472b-454b-a093-9271f4d71a10). Explore all of our interactive apps, built with `spatialLIBD`, [iSEE](https://bioconductor.org/packages/iSEE) and other tools, at [research.libd.org](https://research.libd.org/).
+The number of engaged visits to the `spatialLIBD` apps and websites (this website, the [spatialLIBD app](http://spatial.libd.org/spatialLIBD/), and the apps for other LIBD projects built with `spatialLIBD`) by country over the last 12 months, from Google Analytics. Engaged visits last longer than 10 seconds or view more than one page, which leaves out most visits from bots. You can also open the [full report](https://datastudio.google.com/reporting/538cea7a-472b-454b-a093-9271f4d71a10). Explore all of our interactive apps, built with `spatialLIBD`, [iSEE](https://bioconductor.org/packages/iSEE) and other tools, at [research.libd.org](https://research.libd.org/).
 
 <div class="ga-map" data-external="1" data-src="https://datastudio.google.com/embed/reporting/538cea7a-472b-454b-a093-9271f4d71a10/page/U2eFG" data-title="Visitors to the spatialLIBD apps and websites by country" data-canvas="1000x449" data-parts="map:15,30,552,405;table:567,30,400,405"></div>
 <script>
