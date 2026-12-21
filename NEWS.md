@@ -1,3 +1,16 @@
+# spatialLIBD 1.27.9
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* The footer of `run_app()` and the documentation website now show where the
+visitors to the `spatialLIBD` apps and websites come from with a Google
+Analytics map, replacing the ClustrMaps widget. The app loads the code that
+draws this map, so a custom `footer.html` (see `docs_path`) only needs a
+`<div class="ga-map">` like the one in the default footer.
+* The default footer now links to [research.libd.org](https://research.libd.org/),
+which lists all of our interactive apps built with `spatialLIBD`, `iSEE` and
+other tools.
+
 # spatialLIBD 1.27.8
 
 BUG FIXES

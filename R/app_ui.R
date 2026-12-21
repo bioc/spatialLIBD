@@ -83,6 +83,11 @@ golem_add_external_resources <- function(docs_path) {
         htmltools::htmlDependency("spatiallibd-viewer", viewer_version,
             src = c(file = viewer_path),
             script = "viewer.js", stylesheet = "viewer.css"),
+        # Draws any <div class="ga-map"> in a footer: the visitor map report in
+        # full on wide screens, and its map and table stacked on narrow ones.
+        htmltools::htmlDependency("ga-map", as.character(utils::packageVersion("spatialLIBD")),
+            src = c(file = system.file("app", "ga-map", package = "spatialLIBD")),
+            script = "ga-map.js"),
         tags$style(HTML(".app-plot-spacing { height: 2rem; }"))
     )
 }
